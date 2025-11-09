@@ -1,0 +1,101 @@
+
+ line       object           ucode  source program
+
+   1    (35    1    2)     main       proc    1       2       2
+   2    (38    2    1)                sym     2       1       1
+   3    (20    0     )                ldc     0
+   4    (24    2    1)                str     2       1
+   5    (34          )     $$0        nop
+   6    (20    1     )                ldc     1
+   7    (28   34     )                fjp     $$1
+   8    (19    2    1)                lod     2       1
+   9    (20    1     )                ldc     1
+  10    ( 6          )                add
+  11    (24    2    1)                str     2       1
+  12    (19    2    1)                lod     2       1
+  13    (20    5     )                ldc     5
+  14    (17          )                eq
+  15    (28   17     )                fjp     $$2
+  16    (26    5     )                ujp     $$0
+  17    (34          )     $$2        nop
+  18    (19    2    1)                lod     2       1
+  19    (20    8     )                ldc     8
+  20    (17          )                eq
+  21    (28   23     )                fjp     $$3
+  22    (26   34     )                ujp     $$1
+  23    (34          )     $$3        nop
+  24    (23          )                ldp
+  25    (55          )                lds     "i = "
+  26    (29   -2     )                call    write
+  27    (23          )                ldp
+  28    (19    2    1)                lod     2       1
+  29    (29   -2     )                call    write
+  30    (23          )                ldp
+  31    (55          )                lds     "\n"
+  32    (29   -2     )                call    write
+  33    (26    5     )                ujp     $$0
+  34    (34          )     $$1        nop
+  35    (23          )                ldp
+  36    (55          )                lds     "After Loop ended\n"
+  37    (29   -2     )                call    write
+  38    (23          )                ldp
+  39    (55          )                lds     "i = "
+  40    (29   -2     )                call    write
+  41    (23          )                ldp
+  42    (19    2    1)                lod     2       1
+  43    (29   -2     )                call    write
+  44    (23          )                ldp
+  45    (55          )                lds     "\n"
+  46    (29   -2     )                call    write
+  47    (30          )                ret
+  48    (36          )                end
+  49    (37    0     )                bgn     0
+  50    (23          )                ldp
+  51    (29    1     )                call    main
+  52    (36          )                end
+
+
+
+   ****    Result    ****
+
+
+ i =  1 
+ i =  2 
+ i =  3 
+ i =  4 
+ i =  6 
+ i =  7 
+ After Loop ended
+ i =  8 
+
+
+   **********************
+
+
+
+
+                 #### Statistics ####
+
+
+    ****  Static Instruction Counts  ****
+
+
+add    =  1       eq     =  2       lod    =  5       ldc    =  5       
+ldp    =  8       str    =  2       ujp    =  3       fjp    =  3       
+call   =  8       ret    =  1       nop    =  4       proc   =  1       
+end    =  2       bgn    =  1       sym    =  1       lds    =  5       
+
+
+
+  ****  Dynamic instruction counts  ****
+
+
+add    =  8         eq     =  15        lod    =  30        ldc    =  32        
+ldp    =  23        str    =  9         ujp    =  8         fjp    =  23        
+call   =  23        ret    =  1         nop    =  22        proc   =  1         
+end    =  1         bgn    =  1         sym    =  1         lds    =  15        
+
+
+ Executable instruction count  =   188
+
+ Total execution cycle         =   2100

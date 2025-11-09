@@ -1,0 +1,161 @@
+
+ line       object           ucode  source program
+
+   1    (35    6    2)     main       proc    6       2       2
+   2    (38    2    1)                sym     2       1       2
+   3    (38    2    3)                sym     2       3       2
+   4    (38    2    5)                sym     2       5       2
+   5    (21    2    1)                lda     2       1
+   6    (20    1     )                ldc     1
+   7    ( 6          )                add
+   8    (20   10     )                ldc     10
+   9    (25          )                sti
+  10    (21    2    1)                lda     2       1
+  11    (20    2     )                ldc     2
+  12    ( 6          )                add
+  13    (20   20     )                ldc     20
+  14    (25          )                sti
+  15    (21    2    3)                lda     2       3
+  16    (20    1     )                ldc     1
+  17    ( 6          )                add
+  18    (20    3     )                ldc     3
+  19    (25          )                sti
+  20    (21    2    3)                lda     2       3
+  21    (20    2     )                ldc     2
+  22    ( 6          )                add
+  23    (20    7     )                ldc     7
+  24    (25          )                sti
+  25    (23          )                ldp
+  26    (55          )                lds     "Point1 = "
+  27    (29   -2     )                call    write
+  28    (23          )                ldp
+  29    (21    2    1)                lda     2       1
+  30    (20    1     )                ldc     1
+  31    ( 6          )                add
+  32    (22          )                ldi
+  33    (29   -2     )                call    write
+  34    (23          )                ldp
+  35    (55          )                lds     ", "
+  36    (29   -2     )                call    write
+  37    (23          )                ldp
+  38    (21    2    1)                lda     2       1
+  39    (20    2     )                ldc     2
+  40    ( 6          )                add
+  41    (22          )                ldi
+  42    (29   -2     )                call    write
+  43    (23          )                ldp
+  44    (55          )                lds     "\n"
+  45    (29   -2     )                call    write
+  46    (23          )                ldp
+  47    (55          )                lds     "Point2 = "
+  48    (29   -2     )                call    write
+  49    (23          )                ldp
+  50    (21    2    3)                lda     2       3
+  51    (20    1     )                ldc     1
+  52    ( 6          )                add
+  53    (22          )                ldi
+  54    (29   -2     )                call    write
+  55    (23          )                ldp
+  56    (55          )                lds     ", "
+  57    (29   -2     )                call    write
+  58    (23          )                ldp
+  59    (21    2    3)                lda     2       3
+  60    (20    2     )                ldc     2
+  61    ( 6          )                add
+  62    (22          )                ldi
+  63    (29   -2     )                call    write
+  64    (23          )                ldp
+  65    (55          )                lds     "\n"
+  66    (29   -2     )                call    write
+  67    (21    2    5)                lda     2       5
+  68    (20    1     )                ldc     1
+  69    ( 6          )                add
+  70    (21    2    1)                lda     2       1
+  71    (20    1     )                ldc     1
+  72    ( 6          )                add
+  73    (22          )                ldi
+  74    (21    2    3)                lda     2       3
+  75    (20    1     )                ldc     1
+  76    ( 6          )                add
+  77    (22          )                ldi
+  78    ( 6          )                add
+  79    (25          )                sti
+  80    (21    2    5)                lda     2       5
+  81    (20    2     )                ldc     2
+  82    ( 6          )                add
+  83    (21    2    1)                lda     2       1
+  84    (20    2     )                ldc     2
+  85    ( 6          )                add
+  86    (22          )                ldi
+  87    (21    2    3)                lda     2       3
+  88    (20    2     )                ldc     2
+  89    ( 6          )                add
+  90    (22          )                ldi
+  91    ( 6          )                add
+  92    (25          )                sti
+  93    (23          )                ldp
+  94    (55          )                lds     "Sum = "
+  95    (29   -2     )                call    write
+  96    (23          )                ldp
+  97    (21    2    5)                lda     2       5
+  98    (20    1     )                ldc     1
+  99    ( 6          )                add
+ 100    (22          )                ldi
+ 101    (29   -2     )                call    write
+ 102    (23          )                ldp
+ 103    (55          )                lds     ", "
+ 104    (29   -2     )                call    write
+ 105    (23          )                ldp
+ 106    (21    2    5)                lda     2       5
+ 107    (20    2     )                ldc     2
+ 108    ( 6          )                add
+ 109    (22          )                ldi
+ 110    (29   -2     )                call    write
+ 111    (23          )                ldp
+ 112    (55          )                lds     "\n"
+ 113    (29   -2     )                call    write
+ 114    (30          )                ret
+ 115    (36          )                end
+ 116    (37    0     )                bgn     0
+ 117    (23          )                ldp
+ 118    (29    1     )                call    main
+ 119    (36          )                end
+
+
+
+   ****    Result    ****
+
+
+ Point1 =  10 ,  20 
+ Point2 =  3 ,  7 
+ Sum =  13 ,  27 
+
+
+   **********************
+
+
+
+
+                 #### Statistics ####
+
+
+    ****  Static Instruction Counts  ****
+
+
+add    =  18      ldc    =  20      lda    =  16      ldi    =  10      
+ldp    =  16      sti    =  6       call   =  16      ret    =  1       
+proc   =  1       end    =  2       bgn    =  1       sym    =  3       
+lds    =  9       
+
+
+  ****  Dynamic instruction counts  ****
+
+
+add    =  18        ldc    =  20        lda    =  16        ldi    =  10        
+ldp    =  16        sti    =  6         call   =  16        ret    =  1         
+proc   =  1         end    =  1         bgn    =  1         sym    =  3         
+lds    =  9         
+
+ Executable instruction count  =   113
+
+ Total execution cycle         =   1265

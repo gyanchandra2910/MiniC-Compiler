@@ -1,0 +1,76 @@
+
+ line       object           ucode  source program
+
+   1    (35    6    2)     main       proc    6       2       2
+   2    (38    2    1)                sym     2       1       2
+   3    (38    2    3)                sym     2       3       2
+   4    (38    2    5)                sym     2       5       2
+   5    (40          )                ldf     3.14
+   6    (42          )                stf     2       1
+   7    (23          )                ldp
+   8    (55          )                lds     "Enter radius: "
+   9    (29   -2     )                call    write
+  10    (21    2    3)                lda     2       3
+  11    (57          )                rd      1
+  12    (41          )                ldf_var 2       1
+  13    (41          )                ldf_var 2       3
+  14    (45          )                multf
+  15    (41          )                ldf_var 2       3
+  16    (45          )                multf
+  17    (42          )                stf     2       5
+  18    (23          )                ldp
+  19    (55          )                lds     "Area of circle with radius "
+  20    (29   -2     )                call    write
+  21    (23          )                ldp
+  22    (41          )                ldf_var 2       3
+  23    (201073741824     )                ldc     1073741824
+  24    (29   -2     )                call    write
+  25    (23          )                ldp
+  26    (55          )                lds     " is: "
+  27    (29   -2     )                call    write
+  28    (23          )                ldp
+  29    (41          )                ldf_var 2       5
+  30    (201073741824     )                ldc     1073741824
+  31    (29   -2     )                call    write
+  32    (30          )                ret
+  33    (36          )                end
+  34    (37    0     )                bgn     0
+  35    (23          )                ldp
+  36    (29    1     )                call    main
+  37    (36          )                end
+
+
+
+   ****    Result    ****
+
+
+ Enter radius:  Area of circle with radius  2  is:  12.56
+
+   **********************
+
+
+
+
+                 #### Statistics ####
+
+
+    ****  Static Instruction Counts  ****
+
+
+ldc    =  2       lda    =  1       ldp    =  6       call   =  6       
+ret    =  1       proc   =  1       end    =  2       bgn    =  1       
+sym    =  3       ldf    =  1       ldf_var  =  5       stf    =  2       
+multf  =  2       lds    =  3       rd     =  1       
+
+
+  ****  Dynamic instruction counts  ****
+
+
+ldc    =  2         lda    =  1         ldp    =  6         call   =  6         
+ret    =  1         proc   =  1         end    =  1         bgn    =  1         
+sym    =  3         ldf    =  1         ldf_var  =  5         stf    =  2         
+multf  =  2         lds    =  3         rd     =  1         
+
+ Executable instruction count  =   31
+
+ Total execution cycle         =   590

@@ -1,0 +1,86 @@
+
+ line       object           ucode  source program
+
+   1    (35    2    2)     main       proc    2       2       2
+   2    (38    2    1)                sym     2       1       1
+   3    (38    2    2)                sym     2       2       1
+   4    (20   42     )                ldc     42
+   5    (24    2    1)                str     2       1
+   6    (21    2    1)                lda     2       1
+   7    (24    2    2)                str     2       2
+   8    (23          )                ldp
+   9    (55          )                lds     "x = "
+  10    (29   -2     )                call    write
+  11    (23          )                ldp
+  12    (19    2    1)                lod     2       1
+  13    (29   -2     )                call    write
+  14    (23          )                ldp
+  15    (55          )                lds     "\n"
+  16    (29   -2     )                call    write
+  17    (23          )                ldp
+  18    (55          )                lds     "*p = "
+  19    (29   -2     )                call    write
+  20    (23          )                ldp
+  21    (19    2    2)                lod     2       2
+  22    (22          )                ldi
+  23    (29   -2     )                call    write
+  24    (23          )                ldp
+  25    (55          )                lds     "\n"
+  26    (29   -2     )                call    write
+  27    (19    2    2)                lod     2       2
+  28    (20  100     )                ldc     100
+  29    (25          )                sti
+  30    (23          )                ldp
+  31    (55          )                lds     "After *p = 100, x = "
+  32    (29   -2     )                call    write
+  33    (23          )                ldp
+  34    (19    2    1)                lod     2       1
+  35    (29   -2     )                call    write
+  36    (23          )                ldp
+  37    (55          )                lds     "\n"
+  38    (29   -2     )                call    write
+  39    (30          )                ret
+  40    (36          )                end
+  41    (37    0     )                bgn     0
+  42    (23          )                ldp
+  43    (29    1     )                call    main
+  44    (36          )                end
+
+
+
+   ****    Result    ****
+
+
+ x =  42 
+ *p =  42 
+ After *p = 100, x =  100 
+
+
+   **********************
+
+
+
+
+                 #### Statistics ####
+
+
+    ****  Static Instruction Counts  ****
+
+
+lod    =  4       ldc    =  2       lda    =  1       ldi    =  1       
+ldp    =  10      str    =  2       sti    =  1       call   =  10      
+ret    =  1       proc   =  1       end    =  2       bgn    =  1       
+sym    =  2       lds    =  6       
+
+
+  ****  Dynamic instruction counts  ****
+
+
+lod    =  4         ldc    =  2         lda    =  1         ldi    =  1         
+ldp    =  10        str    =  2         sti    =  1         call   =  10        
+ret    =  1         proc   =  1         end    =  1         bgn    =  1         
+sym    =  2         lds    =  6         
+
+ Executable instruction count  =   39
+
+ Total execution cycle         =   555

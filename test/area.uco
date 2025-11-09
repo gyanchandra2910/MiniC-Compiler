@@ -1,0 +1,37 @@
+main       proc    6       2       2
+           sym     2       1       2
+           sym     2       3       2
+           sym     2       5       2
+           ldf     3.14
+           stf     2       1
+           ldp
+           lds     "Enter radius: "
+           call    write
+           lda     2       3
+           rd      1
+           ldf_var 2       1
+           ldf_var 2       3
+           multf
+           ldf_var 2       3
+           multf
+           stf     2       5
+           ldp
+           lds     "Area of circle with radius "
+           call    write
+           ldp
+           ldf_var 2       3
+           ldc     1073741824
+           call    write
+           ldp
+           lds     " is: "
+           call    write
+           ldp
+           ldf_var 2       5
+           ldc     1073741824
+           call    write
+           ret
+           end
+           bgn     0
+           ldp
+           call    main
+           end

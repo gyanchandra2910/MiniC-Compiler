@@ -1,0 +1,119 @@
+main       proc    6       2       2
+           sym     2       1       2
+           sym     2       3       2
+           sym     2       5       2
+           lda     2       1
+           ldc     1
+           add
+           ldc     10
+           sti
+           lda     2       1
+           ldc     2
+           add
+           ldc     20
+           sti
+           lda     2       3
+           ldc     1
+           add
+           ldc     3
+           sti
+           lda     2       3
+           ldc     2
+           add
+           ldc     7
+           sti
+           ldp
+           lds     "Point1 = "
+           call    write
+           ldp
+           lda     2       1
+           ldc     1
+           add
+           ldi
+           call    write
+           ldp
+           lds     ", "
+           call    write
+           ldp
+           lda     2       1
+           ldc     2
+           add
+           ldi
+           call    write
+           ldp
+           lds     "\n"
+           call    write
+           ldp
+           lds     "Point2 = "
+           call    write
+           ldp
+           lda     2       3
+           ldc     1
+           add
+           ldi
+           call    write
+           ldp
+           lds     ", "
+           call    write
+           ldp
+           lda     2       3
+           ldc     2
+           add
+           ldi
+           call    write
+           ldp
+           lds     "\n"
+           call    write
+           lda     2       5
+           ldc     1
+           add
+           lda     2       1
+           ldc     1
+           add
+           ldi
+           lda     2       3
+           ldc     1
+           add
+           ldi
+           add
+           sti
+           lda     2       5
+           ldc     2
+           add
+           lda     2       1
+           ldc     2
+           add
+           ldi
+           lda     2       3
+           ldc     2
+           add
+           ldi
+           add
+           sti
+           ldp
+           lds     "Sum = "
+           call    write
+           ldp
+           lda     2       5
+           ldc     1
+           add
+           ldi
+           call    write
+           ldp
+           lds     ", "
+           call    write
+           ldp
+           lda     2       5
+           ldc     2
+           add
+           ldi
+           call    write
+           ldp
+           lds     "\n"
+           call    write
+           ret
+           end
+           bgn     0
+           ldp
+           call    main
+           end
